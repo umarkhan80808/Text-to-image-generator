@@ -1,13 +1,27 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { Layout } from "@/components/layout/Layout";
+import { HeroSection } from "@/components/home/HeroSection";
+import { PricingSection } from "@/components/home/PricingSection";
+import { Helmet } from "react-helmet-async";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <>
+      <Helmet>
+        <title>PixelForge - AI Text to Image Generator | Create Stunning Art</title>
+        <meta
+          name="description"
+          content="Transform your imagination into stunning visuals with PixelForge AI. Generate beautiful images from text prompts in seconds. Try it free!"
+        />
+        <meta
+          name="keywords"
+          content="AI image generator, text to image, AI art, image generation, artificial intelligence art"
+        />
+      </Helmet>
+      <Layout>
+        <HeroSection />
+        <PricingSection />
+      </Layout>
+    </>
   );
 };
 
